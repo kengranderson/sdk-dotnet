@@ -25,6 +25,10 @@ namespace AuthorizeNet.Util
         static readonly string ProxyHost = Environment.GetProperty(Constants.HttpsProxyHost);
         static readonly int ProxyPort = Environment.getIntProperty(Constants.HttpsProxyPort);
 
+        //static readonly bool UseProxy = true;
+        //static readonly string ProxyHost = "127.0.0.1";
+        //static readonly int ProxyPort = 8888;
+
         static HttpUtility()
         {
             var httpClientHandler = new HttpClientHandler();
